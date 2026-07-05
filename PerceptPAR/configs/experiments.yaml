@@ -1,0 +1,22 @@
+# PerceptPAR training configuration
+# Architecture is fixed to shared_mlp (best mAP + best generalisation).
+# Per-attribute threshold calibration replaces the static τ=0.3 cutoff.
+
+defaults:
+  dataset_path: ../msp60k
+  batch_size: 128
+  num_workers: 8
+  epochs: 30
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  seed: 42
+  threshold: 0.3            # fallback threshold (calibrated thresholds take precedence)
+  val_ratio: 0.1
+  checkpoint_dir: checkpoints
+  checkpoint_name: shared_mlp_seed42.pth
+  # Maximum pos_weight multiplier to prevent extreme upweighting of near-absent attrs
+  max_pos_weight: 10.0
+
+experiments:
+  shared_mlp:
+    checkpoint_name: shared_mlp_seed42.pth
