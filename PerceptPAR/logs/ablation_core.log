@@ -1,0 +1,40 @@
+nohup: ignoring input
+
+================================================================================
+ABLATION STUDY: CORE MODE
+Total experiments: 4
+GPUs: 4 (cuda:0, cuda:1, cuda:2, cuda:3)
+Running in batches of 4
+================================================================================
+
+
+################################################################################
+# BATCH 1/1
+# Running 4 experiments in parallel
+################################################################################
+
+⚠️  A1_2_asym_loss already completed, skipping...
+⚠️  A1_1_baseline already completed, skipping...
+⚠️  A1_5_full already completed, skipping...
+⚠️  A6_7_standard_edl already completed, skipping...
+
+✅ Batch 1/1 completed!
+   Success: 0/4
+
+================================================================================
+ABLATION RESULTS SUMMARY
+================================================================================
+
+Exp ID          Unseen F1    Unseen AUROC   Unseen mAP   Overall F1  
+--------------------------------------------------------------------------------
+A5_14_seed456   N/A          N/A            N/A          N/A         
+
+================================================================================
+Total completed: 1
+Detailed logs: ablation_results/logs
+Analysis: ablation_results/analysis
+================================================================================
+
+
+🎉 All ablation experiments completed!
+Results saved to: ablation_results

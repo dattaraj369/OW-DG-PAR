@@ -1,0 +1,76 @@
+Loaded checkpoint: checkpoints/seenunseen_attr_10_47.pth
+  batch 0/391
+  batch 100/391
+  batch 200/391
+  batch 300/391
+
+Probability statistics — min=0.0902  mean=0.4664  max=0.9623
+
+==============================
+FIXED THRESHOLD τ=0.3
+==============================
+
+Overall
+  mA        : 0.5589
+  Precision : 0.1844
+  Recall    : 0.7637
+  F1        : 0.2456
+  mAP       : 0.2300
+  AUROC     : 0.5995
+
+Seen
+  mA        : 0.5000
+  Precision : 0.2554
+  Recall    : 1.0000
+  F1        : 0.3411
+  mAP       : 0.2762
+  AUROC     : 0.5525
+
+Unseen
+  mA        : 0.5715
+  Precision : 0.1692
+  Recall    : 0.7134
+  F1        : 0.2253
+  mAP       : 0.2202
+  AUROC     : 0.6095
+
+Loaded thresholds from checkpoints/seenunseen_attr_10_47_thresholds.json
+ThresholdCalibrator (57 attributes)
+  τ min / mean / max : 0.050 / 0.321 / 0.650
+  F1 min / mean / max: 0.000 / 0.390 / 0.988
+  Attributes with F1=0: 1
+  Threshold distribution: τ<0.1:5, 0.1≤τ<0.3:21, 0.3≤τ<0.5:26, τ≥0.5:5
+
+==============================
+CALIBRATED PER-ATTRIBUTE THRESHOLDS
+==============================
+(Classification metrics use calibrated thresholds, ranking metrics use raw probs)
+
+Overall
+  mA        : 0.6936
+  Precision : 0.2375
+  Recall    : 0.9663
+  F1        : 0.3813
+  mAP       : 0.2300
+  AUROC     : 0.5995
+
+Seen
+  mA        : 0.5612
+  Precision : 0.2813
+  Recall    : 0.9891
+  F1        : 0.4381
+  mAP       : 0.2762
+  AUROC     : 0.5525
+
+Unseen
+  mA        : 0.7154
+  Precision : 0.2232
+  Recall    : 0.9573
+  F1        : 0.3620
+  mAP       : 0.2202
+  AUROC     : 0.6095
+
+  Seen   mAP=0.2762  AUROC=0.5525
+  Unseen mAP=0.2202  AUROC=0.6095
+
+Mean uncertainty — seen: 0.7203  unseen: 0.5297

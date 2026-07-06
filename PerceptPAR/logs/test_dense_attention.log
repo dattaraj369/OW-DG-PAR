@@ -1,0 +1,76 @@
+Loaded checkpoint: checkpoints/dense_attenntion.pth
+  batch 0/391
+  batch 100/391
+  batch 200/391
+  batch 300/391
+
+Probability statistics — min=0.0786  mean=0.4646  max=0.9741
+
+==============================
+FIXED THRESHOLD τ=0.3
+==============================
+
+Overall
+  mA        : 0.5659
+  Precision : 0.1822
+  Recall    : 0.7643
+  F1        : 0.2450
+  mAP       : 0.2293
+  AUROC     : 0.6210
+
+Seen
+  mA        : 0.6342
+  Precision : 0.1726
+  Recall    : 0.5202
+  F1        : 0.2267
+  mAP       : 0.2624
+  AUROC     : 0.7261
+
+Unseen
+  mA        : 0.5000
+  Precision : 0.1915
+  Recall    : 1.0000
+  F1        : 0.2626
+  mAP       : 0.1974
+  AUROC     : 0.5195
+
+Loaded thresholds from checkpoints/dense_attenntion_thresholds.json
+ThresholdCalibrator (57 attributes)
+  τ min / mean / max : 0.050 / 0.568 / 0.900
+  F1 min / mean / max: 0.000 / 0.402 / 0.988
+  Attributes with F1=0: 1
+  Threshold distribution: τ<0.1:1, 0.1≤τ<0.3:0, 0.3≤τ<0.5:1, τ≥0.5:55
+
+==============================
+CALIBRATED PER-ATTRIBUTE THRESHOLDS
+==============================
+(Classification metrics use calibrated thresholds, ranking metrics use raw probs)
+
+Overall
+  mA        : 0.6930
+  Precision : 0.2443
+  Recall    : 0.9133
+  F1        : 0.3855
+  mAP       : 0.2293
+  AUROC     : 0.6210
+
+Seen
+  mA        : 0.8489
+  Precision : 0.5807
+  Recall    : 0.7757
+  F1        : 0.6642
+  mAP       : 0.2624
+  AUROC     : 0.7261
+
+Unseen
+  mA        : 0.4996
+  Precision : 0.1914
+  Recall    : 0.9979
+  F1        : 0.3212
+  mAP       : 0.1974
+  AUROC     : 0.5195
+
+  Seen   mAP=0.2624  AUROC=0.7261
+  Unseen mAP=0.1974  AUROC=0.5195
+
+Mean uncertainty — seen: 0.3841  unseen: 0.7212

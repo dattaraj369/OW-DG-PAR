@@ -1,0 +1,317 @@
+
+============================================================
+CUDA available: True
+Device: cuda:0
+CUDA device count: 4
+Current CUDA device: 0
+CUDA device name: NVIDIA L40S
+============================================================
+
+
+Experiment     : shared_mlp
+Train samples  : 31616
+Val samples    : 3512
+Checkpoint     : /home/sadia/dattaraj/PerceptPAR/checkpoints/dense_attenntion.pth
+Trainable parameters: 6,075,522 / 6,075,522
+Model device: cuda:0
+Backbone device: cuda:0
+Using asymmetric evidential loss (gamma_pos=1.0, gamma_neg=4.0)
+
+===== Epoch 1/30 =====
+Iter 0 | Loss: 0.4523 | Data: 0.0893 | KL: 0.1243 (×0.0000) | Align: 0.7260 (×0.3630) | Pseudo: 0.0171 (×0.0017)
+  Adaptive weight: 53.398 | CLIP pseudo (unseen): mean=80.977 >0.5=12800.00%
+Iter 200 | Loss: 0.0863 | Data: 0.1014 | KL: 0.1616 (×0.0000) | Align: 0.1169 (×0.0584) | Pseudo: 0.0017 (×0.0002)
+  Adaptive weight: 62.469 | CLIP pseudo (unseen): mean=80.877 >0.5=12800.00%
+Val | F1: 0.2474 | mA: 0.5871 | mAP: 0.2906 | AUROC: 0.6605
+  Probs: min=0.138 mean=0.515 max=0.893 | seen=0.350 unseen=0.674
+  Uncertainty: mean=0.4513 | seen=0.4012 unseen=0.4997
+Saved best checkpoint (val mAP=0.2906)
+
+===== Epoch 2/30 =====
+Iter 0 | Loss: 0.0858 | Data: 0.1266 | KL: 0.1810 (×0.0002) | Align: 0.1149 (×0.0574) | Pseudo: 0.0028 (×0.0003)
+  Adaptive weight: 64.037 | CLIP pseudo (unseen): mean=80.950 >0.5=12800.00%
+Iter 200 | Loss: 0.0755 | Data: 0.1039 | KL: 0.1415 (×0.0002) | Align: 0.1015 (×0.0507) | Pseudo: 0.0007 (×0.0001)
+  Adaptive weight: 58.206 | CLIP pseudo (unseen): mean=80.938 >0.5=12800.00%
+Val | F1: 0.2844 | mA: 0.6122 | mAP: 0.3133 | AUROC: 0.6839
+  Probs: min=0.132 mean=0.471 max=0.918 | seen=0.309 unseen=0.628
+  Uncertainty: mean=0.4735 | seen=0.3915 unseen=0.5526
+Saved best checkpoint (val mAP=0.3133)
+
+===== Epoch 3/30 =====
+Iter 0 | Loss: 0.0811 | Data: 0.0945 | KL: 0.1260 (×0.0003) | Align: 0.1088 (×0.0544) | Pseudo: 0.0012 (×0.0001)
+  Adaptive weight: 57.077 | CLIP pseudo (unseen): mean=80.906 >0.5=12800.00%
+Iter 200 | Loss: 0.0753 | Data: 0.0998 | KL: 0.1179 (×0.0003) | Align: 0.1005 (×0.0503) | Pseudo: 0.0007 (×0.0001)
+  Adaptive weight: 53.929 | CLIP pseudo (unseen): mean=80.943 >0.5=12800.00%
+Val | F1: 0.2855 | mA: 0.6286 | mAP: 0.3277 | AUROC: 0.6880
+  Probs: min=0.115 mean=0.465 max=0.922 | seen=0.301 unseen=0.623
+  Uncertainty: mean=0.4974 | seen=0.3848 unseen=0.6062
+Saved best checkpoint (val mAP=0.3277)
+
+===== Epoch 4/30 =====
+Iter 0 | Loss: 0.0728 | Data: 0.0907 | KL: 0.0990 (×0.0003) | Align: 0.0979 (×0.0490) | Pseudo: 0.0007 (×0.0001)
+  Adaptive weight: 50.383 | CLIP pseudo (unseen): mean=80.940 >0.5=12800.00%
+Iter 200 | Loss: 0.0696 | Data: 0.0968 | KL: 0.0913 (×0.0003) | Align: 0.0926 (×0.0463) | Pseudo: 0.0004 (×0.0000)
+  Adaptive weight: 46.174 | CLIP pseudo (unseen): mean=80.976 >0.5=12800.00%
+Val | F1: 0.2822 | mA: 0.6306 | mAP: 0.3331 | AUROC: 0.6849
+  Probs: min=0.118 mean=0.477 max=0.938 | seen=0.312 unseen=0.636
+  Uncertainty: mean=0.5274 | seen=0.4030 unseen=0.6476
+Saved best checkpoint (val mAP=0.3331)
+
+===== Epoch 5/30 =====
+Iter 0 | Loss: 0.0634 | Data: 0.0959 | KL: 0.0878 (×0.0004) | Align: 0.0853 (×0.0426) | Pseudo: 0.0004 (×0.0000)
+  Adaptive weight: 45.437 | CLIP pseudo (unseen): mean=81.001 >0.5=12800.00%
+Iter 200 | Loss: 0.0683 | Data: 0.0895 | KL: 0.0701 (×0.0003) | Align: 0.0920 (×0.0460) | Pseudo: 0.0005 (×0.0001)
+  Adaptive weight: 40.113 | CLIP pseudo (unseen): mean=80.959 >0.5=12800.00%
+Val | F1: 0.2953 | mA: 0.6310 | mAP: 0.3466 | AUROC: 0.7120
+  Probs: min=0.099 mean=0.473 max=0.944 | seen=0.294 unseen=0.646
+  Uncertainty: mean=0.5100 | seen=0.3620 unseen=0.6529
+Saved t-SNE plot to feature_tsne/dense_attention/epoch_5.png
+Saved best checkpoint (val mAP=0.3466)
+
+===== Epoch 6/30 =====
+Iter 0 | Loss: 0.0646 | Data: 0.1021 | KL: 0.0880 (×0.0005) | Align: 0.0864 (×0.0432) | Pseudo: 0.0008 (×0.0001)
+  Adaptive weight: 44.638 | CLIP pseudo (unseen): mean=80.945 >0.5=12800.00%
+Iter 200 | Loss: 0.0599 | Data: 0.0932 | KL: 0.0720 (×0.0004) | Align: 0.0806 (×0.0403) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 40.020 | CLIP pseudo (unseen): mean=80.978 >0.5=12800.00%
+Val | F1: 0.2862 | mA: 0.6265 | mAP: 0.3505 | AUROC: 0.6869
+  Probs: min=0.113 mean=0.476 max=0.946 | seen=0.312 unseen=0.635
+  Uncertainty: mean=0.5561 | seen=0.4085 unseen=0.6986
+Saved best checkpoint (val mAP=0.3505)
+
+===== Epoch 7/30 =====
+Iter 0 | Loss: 0.0647 | Data: 0.0943 | KL: 0.0699 (×0.0005) | Align: 0.0872 (×0.0436) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 39.006 | CLIP pseudo (unseen): mean=80.978 >0.5=12800.00%
+Iter 200 | Loss: 0.0642 | Data: 0.0934 | KL: 0.0689 (×0.0005) | Align: 0.0859 (×0.0429) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 38.592 | CLIP pseudo (unseen): mean=80.970 >0.5=12800.00%
+Val | F1: 0.2984 | mA: 0.6362 | mAP: 0.3601 | AUROC: 0.7013
+  Probs: min=0.104 mean=0.471 max=0.953 | seen=0.307 unseen=0.630
+  Uncertainty: mean=0.5549 | seen=0.4018 unseen=0.7028
+Saved best checkpoint (val mAP=0.3601)
+
+===== Epoch 8/30 =====
+Iter 0 | Loss: 0.0608 | Data: 0.0914 | KL: 0.0656 (×0.0005) | Align: 0.0813 (×0.0407) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 38.150 | CLIP pseudo (unseen): mean=80.943 >0.5=12800.00%
+Iter 200 | Loss: 0.0684 | Data: 0.0930 | KL: 0.0660 (×0.0005) | Align: 0.0914 (×0.0457) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 37.702 | CLIP pseudo (unseen): mean=80.959 >0.5=12800.00%
+Val | F1: 0.3180 | mA: 0.6393 | mAP: 0.3584 | AUROC: 0.6969
+  Probs: min=0.092 mean=0.464 max=0.956 | seen=0.287 unseen=0.634
+  Uncertainty: mean=0.5309 | seen=0.3589 unseen=0.6968
+
+===== Epoch 9/30 =====
+Iter 0 | Loss: 0.0584 | Data: 0.0933 | KL: 0.0688 (×0.0006) | Align: 0.0786 (×0.0393) | Pseudo: 0.0004 (×0.0000)
+  Adaptive weight: 38.997 | CLIP pseudo (unseen): mean=80.975 >0.5=12800.00%
+Iter 200 | Loss: 0.0659 | Data: 0.0920 | KL: 0.0630 (×0.0006) | Align: 0.0885 (×0.0442) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 37.059 | CLIP pseudo (unseen): mean=80.921 >0.5=12800.00%
+Val | F1: 0.2740 | mA: 0.6226 | mAP: 0.3649 | AUROC: 0.7089
+  Probs: min=0.104 mean=0.476 max=0.955 | seen=0.319 unseen=0.627
+  Uncertainty: mean=0.5735 | seen=0.4337 unseen=0.7084
+Saved best checkpoint (val mAP=0.3649)
+
+===== Epoch 10/30 =====
+Iter 0 | Loss: 0.0514 | Data: 0.0884 | KL: 0.0614 (×0.0006) | Align: 0.0677 (×0.0339) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 37.514 | CLIP pseudo (unseen): mean=80.908 >0.5=12800.00%
+Iter 200 | Loss: 0.0630 | Data: 0.0915 | KL: 0.0626 (×0.0006) | Align: 0.0848 (×0.0424) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 36.817 | CLIP pseudo (unseen): mean=80.997 >0.5=12800.00%
+Val | F1: 0.3188 | mA: 0.6378 | mAP: 0.3662 | AUROC: 0.6980
+  Probs: min=0.088 mean=0.466 max=0.961 | seen=0.293 unseen=0.634
+  Uncertainty: mean=0.5382 | seen=0.3612 unseen=0.7090
+Saved t-SNE plot to feature_tsne/dense_attention/epoch_10.png
+Saved best checkpoint (val mAP=0.3662)
+
+===== Epoch 11/30 =====
+Iter 0 | Loss: 0.0529 | Data: 0.0920 | KL: 0.0653 (×0.0007) | Align: 0.0711 (×0.0356) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 37.511 | CLIP pseudo (unseen): mean=80.905 >0.5=12800.00%
+Iter 200 | Loss: 0.0652 | Data: 0.0935 | KL: 0.0614 (×0.0006) | Align: 0.0872 (×0.0436) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 35.944 | CLIP pseudo (unseen): mean=81.015 >0.5=12800.00%
+Val | F1: 0.3034 | mA: 0.6389 | mAP: 0.3720 | AUROC: 0.6994
+  Probs: min=0.091 mean=0.468 max=0.964 | seen=0.301 unseen=0.630
+  Uncertainty: mean=0.5628 | seen=0.3958 unseen=0.7242
+Saved best checkpoint (val mAP=0.3720)
+
+===== Epoch 12/30 =====
+Iter 0 | Loss: 0.0537 | Data: 0.0900 | KL: 0.0591 (×0.0006) | Align: 0.0710 (×0.0355) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 35.611 | CLIP pseudo (unseen): mean=80.950 >0.5=12800.00%
+Iter 200 | Loss: 0.0489 | Data: 0.0907 | KL: 0.0601 (×0.0006) | Align: 0.0645 (×0.0323) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 35.787 | CLIP pseudo (unseen): mean=80.963 >0.5=12800.00%
+Val | F1: 0.3173 | mA: 0.6427 | mAP: 0.3768 | AUROC: 0.7039
+  Probs: min=0.095 mean=0.467 max=0.969 | seen=0.297 unseen=0.632
+  Uncertainty: mean=0.5488 | seen=0.3820 unseen=0.7100
+Saved best checkpoint (val mAP=0.3768)
+
+===== Epoch 13/30 =====
+Iter 0 | Loss: 0.0474 | Data: 0.0898 | KL: 0.0617 (×0.0006) | Align: 0.0633 (×0.0316) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 37.142 | CLIP pseudo (unseen): mean=80.966 >0.5=12800.00%
+Iter 200 | Loss: 0.0602 | Data: 0.0913 | KL: 0.0608 (×0.0006) | Align: 0.0808 (×0.0404) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 36.212 | CLIP pseudo (unseen): mean=80.988 >0.5=12800.00%
+Val | F1: 0.3227 | mA: 0.6387 | mAP: 0.3746 | AUROC: 0.7020
+  Probs: min=0.083 mean=0.464 max=0.971 | seen=0.289 unseen=0.632
+  Uncertainty: mean=0.5378 | seen=0.3529 unseen=0.7163
+
+===== Epoch 14/30 =====
+Iter 0 | Loss: 0.0541 | Data: 0.0916 | KL: 0.0628 (×0.0006) | Align: 0.0731 (×0.0365) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 36.746 | CLIP pseudo (unseen): mean=80.969 >0.5=12800.00%
+Iter 200 | Loss: 0.0510 | Data: 0.0891 | KL: 0.0594 (×0.0006) | Align: 0.0686 (×0.0343) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 35.451 | CLIP pseudo (unseen): mean=80.987 >0.5=12800.00%
+Val | F1: 0.3072 | mA: 0.6424 | mAP: 0.3778 | AUROC: 0.7186
+  Probs: min=0.078 mean=0.466 max=0.974 | seen=0.293 unseen=0.633
+  Uncertainty: mean=0.5445 | seen=0.3596 unseen=0.7231
+Saved best checkpoint (val mAP=0.3778)
+
+===== Epoch 15/30 =====
+Iter 0 | Loss: 0.0377 | Data: 0.0890 | KL: 0.0593 (×0.0006) | Align: 0.0508 (×0.0254) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 35.942 | CLIP pseudo (unseen): mean=80.986 >0.5=12800.00%
+Iter 200 | Loss: 0.0471 | Data: 0.0906 | KL: 0.0609 (×0.0006) | Align: 0.0625 (×0.0313) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 35.944 | CLIP pseudo (unseen): mean=80.969 >0.5=12800.00%
+Val | F1: 0.3187 | mA: 0.6410 | mAP: 0.3763 | AUROC: 0.6848
+  Probs: min=0.074 mean=0.458 max=0.976 | seen=0.280 unseen=0.630
+  Uncertainty: mean=0.5433 | seen=0.3503 unseen=0.7295
+Saved t-SNE plot to feature_tsne/dense_attention/epoch_15.png
+
+===== Epoch 16/30 =====
+Iter 0 | Loss: 0.0348 | Data: 0.0864 | KL: 0.0558 (×0.0006) | Align: 0.0466 (×0.0233) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.840 | CLIP pseudo (unseen): mean=80.952 >0.5=12800.00%
+Iter 200 | Loss: 0.0408 | Data: 0.0882 | KL: 0.0601 (×0.0006) | Align: 0.0550 (×0.0275) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 35.854 | CLIP pseudo (unseen): mean=80.931 >0.5=12800.00%
+Val | F1: 0.3276 | mA: 0.6421 | mAP: 0.3710 | AUROC: 0.6974
+  Probs: min=0.075 mean=0.456 max=0.980 | seen=0.274 unseen=0.632
+  Uncertainty: mean=0.5276 | seen=0.3197 unseen=0.7284
+
+===== Epoch 17/30 =====
+Iter 0 | Loss: 0.0347 | Data: 0.0883 | KL: 0.0576 (×0.0006) | Align: 0.0473 (×0.0236) | Pseudo: 0.0005 (×0.0001)
+  Adaptive weight: 35.162 | CLIP pseudo (unseen): mean=80.918 >0.5=12800.00%
+Iter 200 | Loss: 0.0364 | Data: 0.0893 | KL: 0.0601 (×0.0006) | Align: 0.0491 (×0.0246) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 35.629 | CLIP pseudo (unseen): mean=80.940 >0.5=12800.00%
+Val | F1: 0.3268 | mA: 0.6447 | mAP: 0.3697 | AUROC: 0.7027
+  Probs: min=0.074 mean=0.461 max=0.983 | seen=0.284 unseen=0.632
+  Uncertainty: mean=0.5289 | seen=0.3203 unseen=0.7303
+
+===== Epoch 18/30 =====
+Iter 0 | Loss: 0.0330 | Data: 0.0878 | KL: 0.0577 (×0.0006) | Align: 0.0441 (×0.0220) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.913 | CLIP pseudo (unseen): mean=80.936 >0.5=12800.00%
+Iter 200 | Loss: 0.0342 | Data: 0.0875 | KL: 0.0574 (×0.0006) | Align: 0.0463 (×0.0231) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.872 | CLIP pseudo (unseen): mean=80.964 >0.5=12800.00%
+Val | F1: 0.3399 | mA: 0.6405 | mAP: 0.3664 | AUROC: 0.7033
+  Probs: min=0.070 mean=0.454 max=0.985 | seen=0.270 unseen=0.631
+  Uncertainty: mean=0.5181 | seen=0.2995 unseen=0.7292
+
+===== Epoch 19/30 =====
+Iter 0 | Loss: 0.0244 | Data: 0.0854 | KL: 0.0566 (×0.0006) | Align: 0.0331 (×0.0165) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 34.912 | CLIP pseudo (unseen): mean=80.933 >0.5=12800.00%
+Iter 200 | Loss: 0.0311 | Data: 0.0864 | KL: 0.0570 (×0.0006) | Align: 0.0425 (×0.0213) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 35.231 | CLIP pseudo (unseen): mean=80.982 >0.5=12800.00%
+Val | F1: 0.3643 | mA: 0.6348 | mAP: 0.3722 | AUROC: 0.6948
+  Probs: min=0.077 mean=0.452 max=0.985 | seen=0.266 unseen=0.631
+  Uncertainty: mean=0.5200 | seen=0.3014 unseen=0.7311
+
+===== Epoch 20/30 =====
+Iter 0 | Loss: 0.0230 | Data: 0.0852 | KL: 0.0557 (×0.0006) | Align: 0.0311 (×0.0155) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.626 | CLIP pseudo (unseen): mean=80.951 >0.5=12800.00%
+Iter 200 | Loss: 0.0241 | Data: 0.0860 | KL: 0.0568 (×0.0006) | Align: 0.0320 (×0.0160) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.786 | CLIP pseudo (unseen): mean=80.929 >0.5=12800.00%
+Val | F1: 0.3301 | mA: 0.6364 | mAP: 0.3705 | AUROC: 0.7016
+  Probs: min=0.070 mean=0.459 max=0.988 | seen=0.279 unseen=0.633
+  Uncertainty: mean=0.5204 | seen=0.3029 unseen=0.7304
+Saved t-SNE plot to feature_tsne/dense_attention/epoch_20.png
+
+===== Epoch 21/30 =====
+Iter 0 | Loss: 0.0174 | Data: 0.0856 | KL: 0.0564 (×0.0006) | Align: 0.0235 (×0.0118) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.801 | CLIP pseudo (unseen): mean=80.917 >0.5=12800.00%
+Iter 200 | Loss: 0.0252 | Data: 0.0855 | KL: 0.0552 (×0.0006) | Align: 0.0351 (×0.0176) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.209 | CLIP pseudo (unseen): mean=80.960 >0.5=12800.00%
+Val | F1: 0.3583 | mA: 0.6351 | mAP: 0.3639 | AUROC: 0.6923
+  Probs: min=0.068 mean=0.444 max=0.989 | seen=0.252 unseen=0.630
+  Uncertainty: mean=0.5003 | seen=0.2602 unseen=0.7322
+
+===== Epoch 22/30 =====
+Iter 0 | Loss: 0.0210 | Data: 0.0848 | KL: 0.0551 (×0.0006) | Align: 0.0287 (×0.0143) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 34.542 | CLIP pseudo (unseen): mean=80.987 >0.5=12800.00%
+Iter 200 | Loss: 0.0155 | Data: 0.0848 | KL: 0.0553 (×0.0006) | Align: 0.0213 (×0.0106) | Pseudo: 0.0005 (×0.0000)
+  Adaptive weight: 34.298 | CLIP pseudo (unseen): mean=80.952 >0.5=12800.00%
+Val | F1: 0.3544 | mA: 0.6331 | mAP: 0.3631 | AUROC: 0.6931
+  Probs: min=0.071 mean=0.454 max=0.989 | seen=0.269 unseen=0.632
+  Uncertainty: mean=0.5122 | seen=0.2843 unseen=0.7323
+
+===== Epoch 23/30 =====
+Iter 0 | Loss: 0.0112 | Data: 0.0839 | KL: 0.0552 (×0.0006) | Align: 0.0156 (×0.0078) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.456 | CLIP pseudo (unseen): mean=80.954 >0.5=12800.00%
+Iter 200 | Loss: 0.0152 | Data: 0.0849 | KL: 0.0561 (×0.0006) | Align: 0.0208 (×0.0104) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 34.903 | CLIP pseudo (unseen): mean=80.996 >0.5=12800.00%
+Val | F1: 0.3611 | mA: 0.6299 | mAP: 0.3689 | AUROC: 0.7062
+  Probs: min=0.065 mean=0.447 max=0.990 | seen=0.257 unseen=0.631
+  Uncertainty: mean=0.5051 | seen=0.2674 unseen=0.7345
+
+===== Epoch 24/30 =====
+Iter 0 | Loss: 0.0122 | Data: 0.0835 | KL: 0.0547 (×0.0005) | Align: 0.0167 (×0.0084) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 34.258 | CLIP pseudo (unseen): mean=80.977 >0.5=12800.00%
+Iter 200 | Loss: 0.0150 | Data: 0.0848 | KL: 0.0559 (×0.0006) | Align: 0.0210 (×0.0105) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 34.543 | CLIP pseudo (unseen): mean=80.931 >0.5=12800.00%
+Val | F1: 0.3572 | mA: 0.6305 | mAP: 0.3612 | AUROC: 0.6869
+  Probs: min=0.059 mean=0.445 max=0.991 | seen=0.251 unseen=0.632
+  Uncertainty: mean=0.4935 | seen=0.2464 unseen=0.7321
+
+===== Epoch 25/30 =====
+Iter 0 | Loss: 0.0094 | Data: 0.0835 | KL: 0.0551 (×0.0006) | Align: 0.0134 (×0.0067) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 34.522 | CLIP pseudo (unseen): mean=80.974 >0.5=12800.00%
+Iter 200 | Loss: 0.0198 | Data: 0.0848 | KL: 0.0548 (×0.0005) | Align: 0.0273 (×0.0137) | Pseudo: 0.0003 (×0.0000)
+  Adaptive weight: 34.371 | CLIP pseudo (unseen): mean=81.084 >0.5=12800.00%
+Val | F1: 0.3599 | mA: 0.6354 | mAP: 0.3682 | AUROC: 0.6828
+  Probs: min=0.064 mean=0.444 max=0.992 | seen=0.249 unseen=0.632
+  Uncertainty: mean=0.4901 | seen=0.2421 unseen=0.7295
+Saved t-SNE plot to feature_tsne/dense_attention/epoch_25.png
+
+===== Epoch 26/30 =====
+Iter 0 | Loss: 0.0119 | Data: 0.0844 | KL: 0.0558 (×0.0006) | Align: 0.0167 (×0.0083) | Pseudo: 0.0004 (×0.0000)
+  Adaptive weight: 34.838 | CLIP pseudo (unseen): mean=80.927 >0.5=12800.00%
+Iter 200 | Loss: 0.0130 | Data: 0.0845 | KL: 0.0553 (×0.0006) | Align: 0.0179 (×0.0089) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.574 | CLIP pseudo (unseen): mean=81.018 >0.5=12800.00%
+Val | F1: 0.3710 | mA: 0.6298 | mAP: 0.3625 | AUROC: 0.6877
+  Probs: min=0.057 mean=0.439 max=0.993 | seen=0.239 unseen=0.631
+  Uncertainty: mean=0.4790 | seen=0.2163 unseen=0.7326
+
+===== Epoch 27/30 =====
+Iter 0 | Loss: 0.0071 | Data: 0.0837 | KL: 0.0553 (×0.0006) | Align: 0.0103 (×0.0051) | Pseudo: 0.0004 (×0.0000)
+  Adaptive weight: 34.556 | CLIP pseudo (unseen): mean=80.940 >0.5=12800.00%
+Iter 200 | Loss: 0.0116 | Data: 0.0838 | KL: 0.0545 (×0.0005) | Align: 0.0162 (×0.0081) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.507 | CLIP pseudo (unseen): mean=80.892 >0.5=12800.00%
+Val | F1: 0.3674 | mA: 0.6294 | mAP: 0.3568 | AUROC: 0.6994
+  Probs: min=0.059 mean=0.438 max=0.992 | seen=0.237 unseen=0.632
+  Uncertainty: mean=0.4829 | seen=0.2227 unseen=0.7342
+
+===== Epoch 28/30 =====
+Iter 0 | Loss: 0.0096 | Data: 0.0834 | KL: 0.0545 (×0.0005) | Align: 0.0135 (×0.0068) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.191 | CLIP pseudo (unseen): mean=80.951 >0.5=12800.00%
+Iter 200 | Loss: 0.0128 | Data: 0.0831 | KL: 0.0539 (×0.0005) | Align: 0.0181 (×0.0090) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.019 | CLIP pseudo (unseen): mean=80.924 >0.5=12800.00%
+Val | F1: 0.3704 | mA: 0.6283 | mAP: 0.3685 | AUROC: 0.6899
+  Probs: min=0.063 mean=0.443 max=0.992 | seen=0.246 unseen=0.633
+  Uncertainty: mean=0.4880 | seen=0.2361 unseen=0.7312
+
+===== Epoch 29/30 =====
+Iter 0 | Loss: 0.0079 | Data: 0.0840 | KL: 0.0553 (×0.0006) | Align: 0.0113 (×0.0057) | Pseudo: 0.0002 (×0.0000)
+  Adaptive weight: 34.684 | CLIP pseudo (unseen): mean=80.957 >0.5=12800.00%
+Iter 200 | Loss: 0.0121 | Data: 0.0833 | KL: 0.0529 (×0.0005) | Align: 0.0167 (×0.0083) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 33.970 | CLIP pseudo (unseen): mean=80.973 >0.5=12800.00%
+Val | F1: 0.3636 | mA: 0.6337 | mAP: 0.3697 | AUROC: 0.7019
+  Probs: min=0.064 mean=0.446 max=0.993 | seen=0.253 unseen=0.632
+  Uncertainty: mean=0.4953 | seen=0.2487 unseen=0.7334
+
+===== Epoch 30/30 =====
+Iter 0 | Loss: 0.0062 | Data: 0.0831 | KL: 0.0542 (×0.0005) | Align: 0.0087 (×0.0044) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.282 | CLIP pseudo (unseen): mean=80.934 >0.5=12800.00%
+Iter 200 | Loss: 0.0113 | Data: 0.0837 | KL: 0.0543 (×0.0005) | Align: 0.0158 (×0.0079) | Pseudo: 0.0001 (×0.0000)
+  Adaptive weight: 34.140 | CLIP pseudo (unseen): mean=80.904 >0.5=12800.00%
+Val | F1: 0.3575 | mA: 0.6280 | mAP: 0.3629 | AUROC: 0.6992
+  Probs: min=0.055 mean=0.440 max=0.993 | seen=0.241 unseen=0.632
+  Uncertainty: mean=0.4818 | seen=0.2204 unseen=0.7342
+Saved t-SNE plot to feature_tsne/dense_attention/epoch_30.png
+
+Training complete. Best val mAP: 0.3778
+Checkpoint: /home/sadia/dattaraj/PerceptPAR/checkpoints/dense_attenntion.pth
+
+Running post-training threshold calibration on validation set...
+ThresholdCalibrator (57 attributes)
+  τ min / mean / max : 0.050 / 0.568 / 0.900
+  F1 min / mean / max: 0.000 / 0.402 / 0.988
+  Attributes with F1=0: 1
+  Threshold distribution: τ<0.1:1, 0.1≤τ<0.3:0, 0.3≤τ<0.5:1, τ≥0.5:55
+Saved calibrated thresholds to /home/sadia/dattaraj/PerceptPAR/checkpoints/dense_attenntion_thresholds.json
