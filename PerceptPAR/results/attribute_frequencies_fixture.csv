@@ -1,0 +1,115 @@
+split,attr_idx,attr_name,pos_count,neg_count,total,pos_rate
+train,0,Female,2,18,20,0.1
+train,1,Child,3,17,20,0.15
+train,2,Adult,0,20,20,0.0
+train,3,Elderly,2,18,20,0.1
+train,4,Fat,2,18,20,0.1
+train,5,Normal,3,17,20,0.15
+train,6,Thin,4,16,20,0.2
+train,7,Bald,4,16,20,0.2
+train,8,Long hair,5,15,20,0.25
+train,9,Black hair,1,19,20,0.05
+train,10,Hat,5,15,20,0.25
+train,11,Glasses,2,18,20,0.1
+train,12,Mask,3,17,20,0.15
+train,13,Helmet,4,16,20,0.2
+train,14,Scarf,6,14,20,0.3
+train,15,Gloves,6,14,20,0.3
+train,16,Front,4,16,20,0.2
+train,17,Back,4,16,20,0.2
+train,18,Side,2,18,20,0.1
+train,19,Short sleeves,2,18,20,0.1
+train,20,Long sleeves,3,17,20,0.15
+train,21,Shirt,3,17,20,0.15
+train,22,Jacket,4,16,20,0.2
+train,23,Suit,4,16,20,0.2
+train,24,Vest,3,17,20,0.15
+train,25,Cotton-padded coat,3,17,20,0.15
+train,26,Coat,4,16,20,0.2
+train,27,Graduation gown,2,18,20,0.1
+train,28,Chef uniform,2,18,20,0.1
+train,29,Trousers,3,17,20,0.15
+train,30,Shorts,2,18,20,0.1
+train,31,Jeans,0,20,20,0.0
+train,32,Long skirt,6,14,20,0.3
+train,33,Short skirt,4,16,20,0.2
+train,34,Dress,4,16,20,0.2
+train,35,Leather shoes,4,16,20,0.2
+train,36,Casual shoes,2,18,20,0.1
+train,37,Boots,1,19,20,0.05
+train,38,Sandals,3,17,20,0.15
+train,39,Other shoes,3,17,20,0.15
+train,40,Backpack,5,15,20,0.25
+train,41,Shoulder bag,3,17,20,0.15
+train,42,Handbag,3,17,20,0.15
+train,43,Plastic bag,2,18,20,0.1
+train,44,Paper bag,5,15,20,0.25
+train,45,Suitcase,5,15,20,0.25
+train,46,Others,2,18,20,0.1
+train,47,Making a phone call,4,16,20,0.2
+train,48,Smoking,6,14,20,0.3
+train,49,Hands behind back,6,14,20,0.3
+train,50,Arms crossed,3,17,20,0.15
+train,51,Walking,3,17,20,0.15
+train,52,Running,2,18,20,0.1
+train,53,Standing,1,19,20,0.05
+train,54,Riding a bicycle,3,17,20,0.15
+train,55,Riding an scooter,2,18,20,0.1
+train,56,Riding a skateboard,3,17,20,0.15
+test,0,Female,2,8,10,0.2
+test,1,Child,2,8,10,0.2
+test,2,Adult,1,9,10,0.1
+test,3,Elderly,4,6,10,0.4
+test,4,Fat,1,9,10,0.1
+test,5,Normal,2,8,10,0.2
+test,6,Thin,4,6,10,0.4
+test,7,Bald,0,10,10,0.0
+test,8,Long hair,0,10,10,0.0
+test,9,Black hair,4,6,10,0.4
+test,10,Hat,1,9,10,0.1
+test,11,Glasses,1,9,10,0.1
+test,12,Mask,0,10,10,0.0
+test,13,Helmet,2,8,10,0.2
+test,14,Scarf,1,9,10,0.1
+test,15,Gloves,3,7,10,0.3
+test,16,Front,5,5,10,0.5
+test,17,Back,1,9,10,0.1
+test,18,Side,1,9,10,0.1
+test,19,Short sleeves,2,8,10,0.2
+test,20,Long sleeves,3,7,10,0.3
+test,21,Shirt,0,10,10,0.0
+test,22,Jacket,0,10,10,0.0
+test,23,Suit,0,10,10,0.0
+test,24,Vest,3,7,10,0.3
+test,25,Cotton-padded coat,0,10,10,0.0
+test,26,Coat,1,9,10,0.1
+test,27,Graduation gown,1,9,10,0.1
+test,28,Chef uniform,0,10,10,0.0
+test,29,Trousers,1,9,10,0.1
+test,30,Shorts,2,8,10,0.2
+test,31,Jeans,4,6,10,0.4
+test,32,Long skirt,1,9,10,0.1
+test,33,Short skirt,1,9,10,0.1
+test,34,Dress,1,9,10,0.1
+test,35,Leather shoes,0,10,10,0.0
+test,36,Casual shoes,1,9,10,0.1
+test,37,Boots,0,10,10,0.0
+test,38,Sandals,2,8,10,0.2
+test,39,Other shoes,1,9,10,0.1
+test,40,Backpack,3,7,10,0.3
+test,41,Shoulder bag,1,9,10,0.1
+test,42,Handbag,1,9,10,0.1
+test,43,Plastic bag,2,8,10,0.2
+test,44,Paper bag,0,10,10,0.0
+test,45,Suitcase,2,8,10,0.2
+test,46,Others,0,10,10,0.0
+test,47,Making a phone call,1,9,10,0.1
+test,48,Smoking,2,8,10,0.2
+test,49,Hands behind back,2,8,10,0.2
+test,50,Arms crossed,0,10,10,0.0
+test,51,Walking,2,8,10,0.2
+test,52,Running,1,9,10,0.1
+test,53,Standing,4,6,10,0.4
+test,54,Riding a bicycle,1,9,10,0.1
+test,55,Riding an scooter,2,8,10,0.2
+test,56,Riding a skateboard,1,9,10,0.1
